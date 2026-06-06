@@ -1,0 +1,38 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+
+venv/
+.venv/
+
+# Django
+
+db.sqlite3
+
+# React
+
+node_modules/
+dist/
+
+# GIS Data (MUY IMPORTANTE)
+
+data/
+
+# Resultados
+
+*.xlsx
+*.csv
+
+# VS Code
+
+.vscode/
+
+# Windows
+
+Thumbs.db
+Desktop.ini
